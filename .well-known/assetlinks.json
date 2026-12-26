@@ -1,0 +1,1 @@
+[{      "relation": ["delegate_permission/common.handle_all_urls"],      "target": {        "namespace": "android_app",        "package_name": "com.kagenodev106.asuna",        "sha256_cert_fingerprints": ["5B:BC:00:DD:29:32:96:3B:C0:9C:D9:3C:42:4A:79:1C:D5:4E:62:E1:3C:82:B1:6B:36:D6:80:A1:89:A8:0D:D9"]      }    }]
